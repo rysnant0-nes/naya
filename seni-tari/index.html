@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2eee4">
+  <meta name="description" content="Peta interaktif tari Nusantara untuk media pembelajaran seni budaya sekolah dasar.">
+  <title>Peta Tari Nusantara — Seni Budaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="map-page">
+  <h1 class="sr-only">Peta Tari Nusantara</h1>
+
+  <main class="map-full" aria-label="Peta tari Indonesia">
+    <div class="map-stage" id="mapStage">
+      <div class="map-canvas" id="mapCanvas"></div>
+      <div class="map-markers" id="mapMarkers"></div>
+    </div>
+  </main>
+
+  <aside class="info-panel" id="infoPanel" aria-live="polite" hidden></aside>
+
+  <footer class="map-credit">Peta: geoBoundaries / OpenStreetMap (ODbL) &middot; 10 tari daerah</footer>
+
+  <div class="detail-overlay" id="detailOverlay" hidden>
+    <div class="detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <button class="detail-close" id="detailClose" type="button" aria-label="Tutup detail tari">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div id="detailContent"></div>
+    </div>
+  </div>
+
+  <noscript><div class="noscript">Aktifkan JavaScript untuk memakai peta tari ini.</div></noscript>
+
+  <script src="map-data.js"></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
